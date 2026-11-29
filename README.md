@@ -1,20 +1,14 @@
-\# Git Learning
+\## Commands Practised
 
 
 
-This repository is where I am learning Git and GitHub.
+\- git init
 
+\- git status
 
+\- git add
 
-\## Goals
+\- git commit
 
-
-
-\- Learn Git commands
-
-\- Learn branching
-
-\- Learn collaboration
-
-\- Practise GitHub
+\- git log
 
