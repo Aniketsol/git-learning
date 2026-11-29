@@ -12,3 +12,5 @@
 
 \- git log
 
+\- learning step by step
+
